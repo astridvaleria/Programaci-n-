@@ -51,6 +51,6 @@ public class InteresSimple {
         System.out.printf("\nEl interes simple generado es: %.2f", interes);
         System.out.println("");
 
-    }
+    }//Fin de Main
     
-}
+}//Fin de Class
