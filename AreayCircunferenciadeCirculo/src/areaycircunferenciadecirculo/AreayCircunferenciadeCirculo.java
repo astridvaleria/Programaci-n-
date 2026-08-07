@@ -47,6 +47,6 @@ public class AreayCircunferenciadeCirculo {
         System.out.printf("\nLa circunferencia es: %.2f", circunferencia);
         System.out.println("");
 
-    }
+    }//Fin de Main
     
-}
+}//Fin de Class
